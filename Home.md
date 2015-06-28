@@ -16,7 +16,7 @@ Ein dunkler Raum. Der Spieler wacht auf und sieht sich um. Er sieht eine Tür.
 * Tür öffnen
   * Die Tür ist durch ein Zahlenschloss gesperrt. Der Spieler muss die richtige Kombination herausfinden. Danach öffnet sich die Tür und der Spieler betritt einen weiteren Raum.
 
-## 3. Szene
+## 2. Szene
 
 TODO
 
